@@ -1,4 +1,4 @@
-### Průběh výroby
+
 
 1. Model pletačky jsem začal modelovat o Vánocích v roce 2017. 
 
