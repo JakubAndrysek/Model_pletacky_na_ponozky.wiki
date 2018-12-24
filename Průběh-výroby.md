@@ -1,7 +1,3 @@
-
-
-
-
 # Model pletačky na ponožky
 
 ## Roční projekt ve kterém jsem vymodeloval a naprogramoval model pletacího stroje na ponožky
@@ -46,7 +42,3 @@
 ### Video
 [![Watch the video](https://github.com/JakubAndrysek/Model_pletacky_na_ponozky/raw/master/Fotky/Ange_logo.jpg)](https://photos.google.com/share/AF1QipPf2oop6pGB2L_BISxVp6hN9wAGHu7s1NGHFrLQgZVNHJF-ZoMhBWx2OzkWOJbZqQ/photo/AF1QipM0H9STEbF3u05I--geT6c9mtoL0onRnDFkZbWt?key=dU80T0hYa1ZwckdHZ2JRQUMtY3ZfTF9LR1JyTEVR)
 
-### Autor: Jakub Andrýsek
-### 22.12.2018
-
-	 
