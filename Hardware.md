@@ -1,4 +1,4 @@
-### použitý hardware
+### Použitý hardware
 1. [Díly ze 3D tiskárny](https://www.fablabbrno.cz/)
 2. [Motor z Merkuru](https://www.gme.cz/stavebnice-merkur-merkur-m-2-1)
 3. [Driver na 2 motory](https://arduino-shop.cz/arduino/877-arduino-h-mustek-pro-krokovy-motor-l298n-dual-h-most-dc-1420490399.html?gclid=Cj0KCQiApILhBRD1ARIsAOXWTzvDcrwm_rGVu16mDN1LCATIRoezBPeKTaPQCzMRfkyECmXNxKf6hUYaAr8CEALw_wcB)
