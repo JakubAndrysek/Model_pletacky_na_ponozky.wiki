@@ -24,6 +24,6 @@
 
 
 
-### Co bych chtěl aby to umělo
+### Co bych chtěl, aby to umělo
 
  - [ ] Chybové hlášky
